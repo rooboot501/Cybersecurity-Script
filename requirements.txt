@@ -1,0 +1,14 @@
+# Cybersecurity Script - 网络安全实验脚本集
+#
+# 安装依赖:
+#   pip install -r requirements.txt
+#
+# 核心依赖:
+scapy>=2.5.0         # 网络数据包嗅探 (packet_sniffer.py, network_utils.py)
+requests>=2.31.0     # HTTP 请求 (web_scanner.py)
+urllib3>=2.1.0       # SSL/TLS 支持
+
+# 可选依赖:
+# python-nmap>=0.7.1   # Nmap 集成 (高级端口扫描)
+# geoip2>=4.7.0        # IP 地理定位 (日志分析)
+# pyOpenSSL>=23.0.0    # 增强 SSL 证书分析
