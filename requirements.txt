@@ -4,11 +4,11 @@
 #   pip install -r requirements.txt
 #
 # 核心依赖:
-scapy>=2.5.0         # 网络数据包嗅探 (packet_sniffer.py, network_utils.py)
-requests>=2.31.0     # HTTP 请求 (web_scanner.py)
+scapy>=2.5.0         # 网络数据包嗅探 (packet_sniffer.py)
+requests>=2.31.0     # HTTP 请求 (web_scanner.py, network_utils.py)
 urllib3>=2.1.0       # SSL/TLS 支持
 
 # 可选依赖:
-# python-nmap>=0.7.1   # Nmap 集成 (高级端口扫描)
-# geoip2>=4.7.0        # IP 地理定位 (日志分析)
-# pyOpenSSL>=23.0.0    # 增强 SSL 证书分析
+# beautifulsoup4>=4.12.0  # HTML 表单解析 (web_scanner.py POST 注入)
+# geoip2>=4.7.0           # IP 地理定位 (log_analyzer.py)
+# yara-python>=4.5.0      # YARA 恶意软件规则扫描 (file_integrity.py)
